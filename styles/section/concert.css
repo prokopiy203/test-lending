@@ -1,0 +1,209 @@
+.concert-title {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.concert {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+/* =========================
+   TABLE (hidden on mobile)
+========================= */
+
+.concert-table {
+  display: none;
+  width: 100%;
+
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.concert-table thead {
+  background: var(--bg-table-head);
+}
+
+.concert-table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.concert-table td {
+  padding: 14px;
+  font-size: 13px;
+  color: var(--color-text);
+}
+
+.concert-table tbody tr {
+  border-top: 1px solid var(--border-color);
+  transition: background 0.2s ease;
+}
+
+.concert-table tbody tr:hover {
+  background: var(--bg-row-hover);
+}
+
+.concert-table td:first-child {
+  font-weight: 500;
+}
+
+.concert-table td:last-child {
+  text-align: right;
+}
+
+/* =========================
+   CARDS (mobile first)
+========================= */
+
+.concert-cards {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.concert-card {
+  background: var(--bg-table);
+  text-align: center;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  backdrop-filter: blur(6px);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.concert-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.concert-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.concert-card-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.concert-card-date {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.concert-card-info {
+  margin-bottom: 12px;
+}
+
+.concert-card-seats {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.concert-card-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease;
+}
+
+.concert-card-btn:hover {
+  background: var(--accent-hover);
+  transform: scale(1.04);
+}
+
+/* =========================
+   ≥768px (TABLET)
+========================= */
+
+@media (min-width: 768px) {
+  .concert-title {
+    font-size: 24px;
+    margin-bottom: 18px;
+  }
+
+  .concert {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+
+  .concert-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .concert-card {
+    flex: 1 1 calc(50% - 10px);
+    padding: 18px;
+  }
+
+  .concert-card-title {
+    font-size: 17px;
+  }
+}
+
+/* =========================
+   ≥1024px (LAPTOP)
+========================= */
+
+@media (min-width: 1024px) {
+  .concert-table-wrapper {
+    border-radius: var(--radius-lg);
+    background: var(--bg-table);
+  }
+
+  .concert-title {
+    font-size: 28px;
+    background: var(--bg-table-head);
+    text-align: left;
+    padding: 12px 20px;
+    margin-bottom: 0px;
+  }
+
+  .concert-cards {
+    display: none;
+  }
+
+  .concert-table {
+    display: table;
+  }
+
+  .concert-table th,
+  .concert-table td {
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   ≥1440px (DESKTOP)
+========================= */
+
+@media (min-width: 1440px) {
+  .concert-title {
+    font-size: 32px;
+  }
+
+  .concert-table th,
+  .concert-table td {
+    padding: 18px 24px;
+  }
+}

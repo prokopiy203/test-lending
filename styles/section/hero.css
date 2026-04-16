@@ -1,0 +1,194 @@
+.hero {
+  min-height: 500px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  background-image: url('/assets/hero-mobile.webp');
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.65) 0%,
+    rgba(0, 0, 0, 0.55) 50%,
+    rgba(0, 0, 0, 0.45) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+
+  color: #fff;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.8),
+    0 3px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  margin-bottom: 16px;
+  opacity: 0.9;
+}
+
+.hero-text {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+.accent {
+  color: #00c2ff;
+}
+
+.hero-btn {
+  position: relative;
+  display: inline-block;
+
+  margin: 24px auto 0;
+  padding: 10px 16px;
+
+  background: #ffd500;
+  color: #000;
+
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  text-decoration: none;
+
+  overflow: hidden;
+
+  /* базове світіння */
+  box-shadow: 0 0 0 rgba(255, 213, 0, 0.4);
+
+  animation: glowPulse 2.5s ease-in-out infinite;
+}
+
+.hero-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 25px rgba(255, 213, 0, 0.8),
+    0 0 60px rgba(255, 213, 0, 0.5);
+}
+
+/* ✨ м’яке "дихання" */
+@keyframes glowPulse {
+  0% {
+    box-shadow:
+      0 0 0 rgba(255, 213, 0, 0.3),
+      0 0 10px rgba(255, 213, 0, 0.2);
+  }
+
+  50% {
+    box-shadow:
+      0 0 20px rgba(255, 213, 0, 0.6),
+      0 0 40px rgba(255, 213, 0, 0.4);
+  }
+
+  100% {
+    box-shadow:
+      0 0 0 rgba(255, 213, 0, 0.3),
+      0 0 10px rgba(255, 213, 0, 0.2);
+  }
+}
+
+@media (min-width: 480px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-subtitle {
+    font-size: 17px;
+  }
+
+  .hero-text {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero {
+    background-image: url('/assets/hero-laptop.webp');
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .hero-btn {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    background-image: url('/assets/hero-dekstop.webp');
+    min-height: 600px;
+  }
+
+  .hero-content {
+    text-align: left;
+  }
+
+  .hero-title {
+    font-size: 52px;
+  }
+
+  .hero-subtitle {
+    font-size: 20px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .hero-btn {
+    margin: 24px 0 0;
+  }
+}
+
+@media (min-width: 1440px) {
+  .hero {
+    min-height: 700px;
+  }
+
+  .hero-title {
+    font-size: 64px;
+  }
+
+  .hero-subtitle {
+    font-size: 22px;
+  }
+
+  .hero-text {
+    font-size: 17px;
+  }
+}

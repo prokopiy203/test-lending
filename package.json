@@ -1,0 +1,26 @@
+{
+  "name": "test-lending",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prokopiy203/test-lending.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/prokopiy203/test-lending/issues"
+  },
+  "homepage": "https://github.com/prokopiy203/test-lending#readme",
+  "dependencies": {
+    "vite": "^8.0.8"
+  }
+}

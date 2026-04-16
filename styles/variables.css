@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #070910;
+  --color-card: #111827;
+  --color-primary: #facc15;
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  --bg-table: #121826;
+  --bg-table-head: rgba(255, 255, 255, 0.02);
+  --bg-row-hover: rgba(255, 255, 255, 0.05);
+
+  --color-text: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+
+  --accent: #ff2e63;
+  --accent-hover: #ff4f7a;
+
+  --container-width: 1168px;
+
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --transition: 0.2s ease;
+}

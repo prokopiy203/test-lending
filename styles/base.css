@@ -1,0 +1,161 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  padding-top: 74px;
+  font-weight: 500;
+  color: var(--color-text);
+  line-height: 1.5;
+  background-color: var(--color-bg);
+}
+
+/* =========================
+   2. MEDIA
+========================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+/* =========================
+3. LINKS
+========================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+4. LISTS
+========================= */
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+/* =========================
+5. CONTAINER (ADAPTIVE)
+========================= */
+
+section {
+  padding: 32px 0;
+  scroll-margin-top: 74px;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+/* ≥768px */
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+    padding: 0 24px;
+  }
+}
+
+/* ≥1024px */
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+    padding: 0 40px;
+  }
+
+  section {
+    padding: 64px 0;
+  }
+}
+
+/* ≥1440px */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1220px;
+    padding: 0;
+  }
+
+  section {
+    padding: 100px 0;
+  }
+}
+/* =========================
+   6. BUTTON BASE
+========================= */
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+/* =========================
+   8. TYPOGRAPHY
+========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+p {
+  margin-top: 12px;
+}
+
+/* =========================
+   9. UTILITIES
+========================= */
+
+.hidden {
+  display: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  border: 0;
+}
